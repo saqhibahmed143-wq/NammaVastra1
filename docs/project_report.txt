@@ -1,0 +1,12 @@
+
+Namma Vastra Internship Project
+
+Objective:
+To create a digital platform for traditional handloom weavers
+using Android application development with Kotlin.
+
+Benefits:
+- Supports local artisans
+- Improves digital visibility
+- Helps self-employment
+- Encourages modern fashion trends
